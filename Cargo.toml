@@ -103,7 +103,7 @@ criterion = { version = "0.5", features = ["html_reports"] }
 inventory = "0.3"
 
 # File watching for hot reload
-notify = "7.0"
+notify = "8.2"
 notify-debouncer-mini = "0.5"
 
 # Python bindings (optional)
